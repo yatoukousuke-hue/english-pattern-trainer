@@ -1,0 +1,408 @@
+:root {
+  color: #18212f;
+  background: #f4f6f8;
+  font-family:
+    "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.app {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 28px;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 16px;
+}
+
+.eyebrow {
+  margin: 0 0 6px;
+  color: #506176;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+button {
+  min-height: 42px;
+  border: 1px solid #1f3b57;
+  border-radius: 6px;
+  padding: 0 16px;
+  color: #fff;
+  background: #1f3b57;
+  cursor: pointer;
+}
+
+button:first-of-type {
+  color: #1f3b57;
+  background: #fff;
+}
+
+.toggle {
+  min-height: 42px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #c7d0db;
+  border-radius: 6px;
+  padding: 0 12px;
+  background: #fff;
+  color: #243348;
+  white-space: nowrap;
+}
+
+.settings {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.settings label {
+  display: grid;
+  gap: 6px;
+  color: #506176;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.settings select {
+  width: 100%;
+  min-height: 42px;
+  border: 1px solid #c7d0db;
+  border-radius: 6px;
+  padding: 0 12px;
+  color: #18212f;
+  background: #fff;
+}
+
+.worksheet {
+  background: #fff;
+  border: 1px solid #d8dee6;
+  border-radius: 8px;
+  padding: 28px 34px 34px;
+  box-shadow: 0 16px 40px rgba(24, 33, 47, 0.08);
+}
+
+.worksheet-header {
+  display: grid;
+  grid-template-columns: 1fr 220px;
+  gap: 24px;
+  border-bottom: 2px solid #18212f;
+  padding-bottom: 18px;
+  margin-bottom: 22px;
+}
+
+.worksheet h2 {
+  margin: 0 0 8px;
+  font-size: 24px;
+}
+
+.meta,
+.instruction,
+.student-info p {
+  margin: 0;
+}
+
+.instruction {
+  line-height: 1.7;
+}
+
+.student-info {
+  display: grid;
+  align-content: end;
+  gap: 14px;
+  font-size: 15px;
+}
+
+.student-info p {
+  border-bottom: 1px solid #18212f;
+  padding-bottom: 8px;
+}
+
+.sentence-list {
+  list-style-position: inside;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 22px;
+}
+
+.sentence-item {
+  break-inside: avoid;
+}
+
+.sentence-text {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.sentence-head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: baseline;
+}
+
+.word-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.word-cell {
+  min-width: 82px;
+  text-align: center;
+}
+
+.word-cell {
+  display: grid;
+  grid-template-rows: auto 24px;
+  border-bottom: 1px solid #18212f;
+  padding: 4px 6px 3px;
+}
+
+.word {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 17px;
+}
+
+.answer-cell {
+  display: none;
+  align-self: end;
+  color: #9a3412;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.pattern-line {
+  display: grid;
+  grid-template-columns: 46px 1fr;
+  gap: 8px;
+  align-items: end;
+  width: 220px;
+}
+
+.blank {
+  height: 28px;
+  border-bottom: 1px solid #18212f;
+}
+
+.answer-pattern {
+  display: none;
+}
+
+.show-answers .answer-pattern {
+  display: inline;
+  color: #9a3412;
+  font-weight: 700;
+}
+
+.show-answers .answer-cell {
+  display: block;
+}
+
+.explanation {
+  display: none;
+  margin: 8px 0 0;
+  color: #9a3412;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.show-answers .explanation {
+  display: block;
+}
+
+@media (max-width: 760px) {
+  .app {
+    padding: 16px;
+  }
+
+  .toolbar,
+  .worksheet-header {
+    grid-template-columns: 1fr;
+    display: grid;
+  }
+
+  .settings {
+    grid-template-columns: 1fr;
+  }
+
+  .actions {
+    align-items: stretch;
+  }
+
+  .actions > * {
+    flex: 1 1 100%;
+  }
+
+  .worksheet {
+    padding: 22px 18px;
+  }
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 8mm;
+  }
+
+  :root,
+  body {
+    background: #fff;
+  }
+
+  .app {
+    max-width: none;
+    padding: 0;
+  }
+
+  .toolbar,
+  .settings {
+    display: none;
+  }
+
+  .worksheet {
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 0;
+  }
+
+  .worksheet-header {
+    grid-template-columns: 1fr 165px;
+    gap: 14px;
+    border-bottom-width: 1px;
+    padding-bottom: 7px;
+    margin-bottom: 5mm;
+  }
+
+  .worksheet h2 {
+    margin-bottom: 3px;
+    font-size: 18px;
+  }
+
+  .instruction,
+  .meta,
+  .student-info {
+    font-size: 11px;
+  }
+
+  .instruction {
+    line-height: 1.3;
+  }
+
+  .student-info {
+    gap: 5px;
+  }
+
+  .student-info p {
+    padding-bottom: 3px;
+  }
+
+  .sentence-list {
+    height: 246mm;
+    grid-template-rows: repeat(7, 1fr);
+    gap: 0;
+    font-size: 13px;
+    line-height: 1.2;
+  }
+
+  .sentence-item {
+    border-bottom: 1px solid #c9d1dc;
+    display: grid;
+    grid-template-rows: auto 1fr;
+    margin: 0;
+    padding: 3.2mm 0 2.8mm;
+  }
+
+  .sentence-item:first-child {
+    padding-top: 0;
+  }
+
+  .sentence-item:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
+  }
+
+  .sentence-text {
+    font-size: 15px;
+  }
+
+  .sentence-head {
+    gap: 12px;
+  }
+
+  .word-row {
+    align-content: end;
+    gap: 6px;
+    margin-top: 2.8mm;
+  }
+
+  .word-cell {
+    min-width: 23mm;
+    grid-template-rows: auto 10mm;
+    padding: 1mm 1.5mm 0.5mm;
+  }
+
+  .word {
+    font-size: 14px;
+  }
+
+  .answer-cell {
+    font-size: 12px;
+  }
+
+  .pattern-line {
+    grid-template-columns: 38px 1fr;
+    gap: 6px;
+    font-size: 13px;
+    width: 45mm;
+  }
+
+  .blank {
+    height: 24px;
+  }
+
+  .answer-pattern {
+    font-size: 12px;
+  }
+
+  .explanation {
+    margin-top: 1.2mm;
+    font-size: 9px;
+    line-height: 1.25;
+  }
+}

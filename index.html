@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>中2英語 文型プリント作成</title>
+    <link rel="stylesheet" href="styles.css?v=6" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="toolbar" aria-label="教材作成メニュー">
+        <div>
+          <p class="eyebrow">中学2年生向け / 中1内容まで</p>
+          <h1>SVOC 文型プリント作成</h1>
+        </div>
+        <div class="actions">
+          <label class="toggle">
+            <input id="answerToggle" type="checkbox" />
+            <span>先生用の解答を表示</span>
+          </label>
+          <button id="newSetButton" type="button">7文を再生成</button>
+          <button id="printButton" type="button">印刷</button>
+        </div>
+      </section>
+
+      <section class="settings" aria-label="プリント設定">
+        <label>
+          講座回
+          <select id="lessonNumber"></select>
+        </label>
+      </section>
+
+      <article id="worksheet" class="worksheet">
+        <header class="worksheet-header">
+          <div>
+            <p id="classPreview" class="meta">【英語】 読解力養成講座　錬成</p>
+            <h2>SVOCを見分けよう</h2>
+            <p class="instruction">
+              英文を読み、それぞれの語句の下に S / V / O / C / × を書きましょう。最後に文型も答えましょう。
+            </p>
+          </div>
+          <div class="student-info">
+            <p id="lessonPreview">第1回</p>
+            <p>Name:</p>
+          </div>
+        </header>
+
+        <ol id="sentenceList" class="sentence-list"></ol>
+      </article>
+    </main>
+
+    <script src="app.js?v=6"></script>
+  </body>
+</html>
