@@ -4,6 +4,7 @@ const sentenceBank = [
     words: ["I", "play", "tennis", "after school"],
     labels: ["S", "V", "O", "×"],
     pattern: "第3文型 SVO",
+    translation: "私は放課後にテニスをします。",
     explanation: "I が主語、play が動作、tennis がその対象。after school は時を表す修飾語句なので ×。",
   },
   {
@@ -11,6 +12,7 @@ const sentenceBank = [
     words: ["My brother", "is", "a student"],
     labels: ["S", "V", "C"],
     pattern: "第2文型 SVC",
+    translation: "私の兄は学生です。",
     explanation: "My brother = a student の関係。be動詞の後ろが主語を説明しているので C。",
   },
   {
@@ -18,6 +20,7 @@ const sentenceBank = [
     words: ["She", "looks", "happy"],
     labels: ["S", "V", "C"],
     pattern: "第2文型 SVC",
+    translation: "彼女は幸せそうに見えます。",
     explanation: "She = happy の関係。looks は「見える」で、後ろの語が主語の状態を説明する。",
   },
   {
@@ -25,6 +28,7 @@ const sentenceBank = [
     words: ["They", "study", "English", "every day"],
     labels: ["S", "V", "O", "×"],
     pattern: "第3文型 SVO",
+    translation: "彼らは毎日英語を勉強します。",
     explanation: "study の対象が English。every day は時を表す修飾語句なので ×。",
   },
   {
@@ -32,6 +36,7 @@ const sentenceBank = [
     words: ["Ken", "can swim", "fast"],
     labels: ["S", "V", "×"],
     pattern: "第1文型 SV",
+    translation: "ケンは速く泳ぐことができます。",
     explanation: "can swim を1つの動詞部分として見る。fast は泳ぎ方を説明する副詞なので ×。",
   },
   {
@@ -39,6 +44,7 @@ const sentenceBank = [
     words: ["The cat", "sleeps", "on the chair"],
     labels: ["S", "V", "×"],
     pattern: "第1文型 SV",
+    translation: "その猫はいすの上で眠っています。",
     explanation: "The cat が主語、sleeps が動詞。on the chair は場所を表す修飾語句なので ×。",
   },
   {
@@ -46,6 +52,7 @@ const sentenceBank = [
     words: ["We", "like", "music"],
     labels: ["S", "V", "O"],
     pattern: "第3文型 SVO",
+    translation: "私たちは音楽が好きです。",
     explanation: "like の対象が music。目的語があるので SVO。",
   },
   {
@@ -53,6 +60,7 @@ const sentenceBank = [
     words: ["This book", "is", "interesting"],
     labels: ["S", "V", "C"],
     pattern: "第2文型 SVC",
+    translation: "この本はおもしろいです。",
     explanation: "This book = interesting の関係。主語の性質を説明しているので C。",
   },
   {
@@ -60,6 +68,7 @@ const sentenceBank = [
     words: ["I", "have", "two pencils"],
     labels: ["S", "V", "O"],
     pattern: "第3文型 SVO",
+    translation: "私は鉛筆を2本持っています。",
     explanation: "have の対象が two pencils。何を持っているかを表すので O。",
   },
   {
@@ -67,6 +76,7 @@ const sentenceBank = [
     words: ["Tom", "runs", "in the park"],
     labels: ["S", "V", "×"],
     pattern: "第1文型 SV",
+    translation: "トムは公園で走ります。",
     explanation: "Tom が主語、runs が動詞。in the park は場所を表す修飾語句なので ×。",
   },
   {
@@ -74,6 +84,7 @@ const sentenceBank = [
     words: ["My mother", "makes", "breakfast"],
     labels: ["S", "V", "O"],
     pattern: "第3文型 SVO",
+    translation: "私の母は朝食を作ります。",
     explanation: "makes の対象が breakfast。何を作るかを表すので O。",
   },
   {
@@ -81,6 +92,7 @@ const sentenceBank = [
     words: ["The sky", "is", "blue"],
     labels: ["S", "V", "C"],
     pattern: "第2文型 SVC",
+    translation: "空は青いです。",
     explanation: "The sky = blue の関係。主語の状態を説明しているので C。",
   },
   {
@@ -88,6 +100,7 @@ const sentenceBank = [
     words: ["I", "want", "a new bag"],
     labels: ["S", "V", "O"],
     pattern: "第3文型 SVO",
+    translation: "私は新しいかばんがほしいです。",
     explanation: "want の対象が a new bag。ほしいものを表すので O。",
   },
   {
@@ -95,6 +108,7 @@ const sentenceBank = [
     words: ["Yumi", "gets up", "early"],
     labels: ["S", "V", "×"],
     pattern: "第1文型 SV",
+    translation: "ユミは早く起きます。",
     explanation: "gets up を1つの動詞部分として見る。early は時を表す修飾語句なので ×。",
   },
   {
@@ -102,6 +116,7 @@ const sentenceBank = [
     words: ["These flowers", "are", "beautiful"],
     labels: ["S", "V", "C"],
     pattern: "第2文型 SVC",
+    translation: "これらの花は美しいです。",
     explanation: "These flowers = beautiful の関係。主語の様子を説明しているので C。",
   },
   {
@@ -109,6 +124,7 @@ const sentenceBank = [
     words: ["He", "watches", "TV", "at night"],
     labels: ["S", "V", "O", "×"],
     pattern: "第3文型 SVO",
+    translation: "彼は夜にテレビを見ます。",
     explanation: "watches の対象が TV。at night は時を表す修飾語句なので ×。",
   },
   {
@@ -116,6 +132,7 @@ const sentenceBank = [
     words: ["We", "go", "to school", "by bus"],
     labels: ["S", "V", "×", "×"],
     pattern: "第1文型 SV",
+    translation: "私たちはバスで学校へ行きます。",
     explanation: "We が主語、go が動詞。to school と by bus は行き先・手段の修飾語句なので ×。",
   },
   {
@@ -123,6 +140,7 @@ const sentenceBank = [
     words: ["The classroom", "is", "clean"],
     labels: ["S", "V", "C"],
     pattern: "第2文型 SVC",
+    translation: "教室はきれいです。",
     explanation: "The classroom = clean の関係。主語の状態を説明しているので C。",
   },
   {
@@ -130,6 +148,7 @@ const sentenceBank = [
     words: ["I", "eat", "lunch", "at twelve"],
     labels: ["S", "V", "O", "×"],
     pattern: "第3文型 SVO",
+    translation: "私は12時に昼食を食べます。",
     explanation: "eat の対象が lunch。at twelve は時を表す修飾語句なので ×。",
   },
   {
@@ -137,6 +156,7 @@ const sentenceBank = [
     words: ["His idea", "sounds", "good"],
     labels: ["S", "V", "C"],
     pattern: "第2文型 SVC",
+    translation: "彼の考えはよさそうに聞こえます。",
     explanation: "His idea = good の関係。sounds は「聞こえる」で、後ろが主語を説明する。",
   },
   {
@@ -144,6 +164,7 @@ const sentenceBank = [
     words: ["Birds", "fly", "in the sky"],
     labels: ["S", "V", "×"],
     pattern: "第1文型 SV",
+    translation: "鳥は空を飛びます。",
     explanation: "Birds が主語、fly が動詞。in the sky は場所を表す修飾語句なので ×。",
   },
 ];
@@ -203,7 +224,7 @@ function renderSentences() {
 
     const explanation = document.createElement("p");
     explanation.className = "explanation";
-    explanation.textContent = `判断: ${sentence.explanation}`;
+    explanation.textContent = `訳: ${sentence.translation} / 判断: ${sentence.explanation}`;
 
     head.append(text, patternLine);
     item.append(head, wordRow, explanation);
