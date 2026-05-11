@@ -279,14 +279,24 @@ button:first-of-type {
     margin: 8mm;
   }
 
+  html {
+    width: 210mm;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
   :root,
   body {
+    width: 210mm;
+    min-width: 210mm;
     background: #fff;
   }
 
   .app {
-    max-width: none;
+    width: 194mm;
+    max-width: 194mm;
     padding: 0;
+    margin: 0;
   }
 
   .toolbar,
@@ -295,6 +305,7 @@ button:first-of-type {
   }
 
   .worksheet {
+    width: 194mm;
     border: 0;
     border-radius: 0;
     box-shadow: none;
@@ -302,6 +313,7 @@ button:first-of-type {
   }
 
   .worksheet-header {
+    display: grid;
     grid-template-columns: 1fr 165px;
     gap: 14px;
     border-bottom-width: 1px;
@@ -362,7 +374,10 @@ button:first-of-type {
   }
 
   .sentence-head {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 45mm;
     gap: 12px;
+    align-items: end;
   }
 
   .word-row {
@@ -389,7 +404,7 @@ button:first-of-type {
     grid-template-columns: 38px 1fr;
     gap: 6px;
     font-size: 13px;
-    width: 45mm;
+    width: 100%;
   }
 
   .blank {
